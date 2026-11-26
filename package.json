@@ -1,0 +1,13 @@
+{
+  "name": "vertice-veiculos",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node backend/server.js",
+    "test": "node --test backend/testes/cadastro.test.js"
+  }
+}
